@@ -72,7 +72,7 @@ function expenseCategory(t) {
 }
 const ALL = () => [1, 1, 1, 1, 1, 1, 1], WDAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"], dateOf = k => new Date(k + "T00:00"), dow = d => (d.getDay() + 6) % 7;
 const fresh = () => ({
-  v: 2, id: Math.random().toString(36).slice(2, 10), at: 0, name: "", look: "white", accent: "fire", type: "tall", tiles: BOARD(), board: [],
+  v: 2, id: Math.random().toString(36).slice(2, 10), at: 0, name: "", look: "white", accent: "fire", type: "tall", tiles: BOARD(), board: [], asked: [],
   remind: {am: "07:30", pm: "20:30", early: 10}, letter: {text: "", sealed: ""}, days: {}, carried: "", blocks: [], tasks: [], dump: [], goals: [], reviews: {}, water: 8, rest: 8, move: 30, pages: 20, budget: 0, race: {name: "", date: ""}, spends: [], book: "", shelf: [], quits: [], notes: [], word: "", wordline: "", hide: [], calm: false, glass: 62, round: 24,
   habits: [{name: "Walk outside", on: ALL(), days: {}}, {name: "Lift weights", on: [1, 0, 1, 0, 1, 0, 0], days: {}}, {name: "No screens after 9:30", on: ALL(), days: {}}],
   numbers: [{name: "Books read", now: 0, target: 12, step: 1}, {name: "Kilometres run", now: 0, target: 500, step: 5}, {name: "Dollars saved", now: 0, target: 5000, step: 100}],
